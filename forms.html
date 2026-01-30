@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Forms</title>
+</head>
+<body>  
+    <h2>Course Registration Form</h2>
+    <form >
+    <table>
+        <tr>
+            <td><label for="name">Name</label></td>
+            <td><input type="text" placeholder="Ex:jana" required></td>
+        </tr>
+
+        <tr>
+            <td><label for="sname">Surname</label></td>
+            <td><input type="text" placeholder="Ex: S"></td>
+        </tr>
+
+        <tr>
+            <td><label for="mbo">Mobile Number</label></td>
+            <td><input type="tel" placeholder="Ex: 9043687771" required maxlength="10"></td>
+        </tr>
+        <tr>
+            <td><label for="mail">Email</label></td>
+            <td><input type="mail" placeholder="Ex:abc@gmail.com" required></td>
+        </tr>
+        <tr>
+            <td><label for="pass">Password</label></td>
+            <td><input type="password" placeholder="min 8 character" minlength="8" required></td>
+        </tr>
+        <tr>
+            <td><label for="cpass">Confirm Password</label></td>
+            <td><input type="password" placeholder="Ex:min 8 character" required minlength="8"></td>
+
+        </tr>
+        <tr>
+            <td><label for="dob">DOB</label></td>
+            <td><input type="date" ></td>
+        </tr>
+        <tr>
+            <td><label for="age">AGE</label></td>
+            <td><input type="number" required min="18" max="65"></td>
+        </tr>
+
+        
+        <tr>
+            <td><label for="gender" >Gender</label></td>
+            <td>
+                <input type="radio" name="gender" value="male" id="gender"> <label for="">Male</label>
+                <input type="radio" name="gender" value="female" id="gender"> <label for="">Female</label>
+                <input type="radio" name="gender" value="others" id="gender"> <label for="">Others</label>
+            
+            </td>
+        </tr>
+
+        <tr>
+            <td><label for="select">Select Country</label></td>
+            <td><select name="select" id="select">
+                <option name="select" value="INDIA">INDIA</option>
+                <option name="select" value="USA">USA</option>
+                <option name="select" value="CHINA">CHINA</option>
+            </select></td>
+        </tr>
+
+        <tr>
+            <td><label for="upload file">Upload Picture</label></td>
+            <td><input type="file" ></td>
+        </tr>
+        <tr>
+            <td><input type="reset" ></td>
+        </tr>
+        <tr><td><input type="submit" ></td></tr>
+        
+
+    </table>
+
+
+    </form>
+    
+</body>
+</html>
